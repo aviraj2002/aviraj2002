@@ -61,17 +61,30 @@ Simple ecommerce layout project for frontend practice.
 
 ---
 
-### **4. BolllyTune Music Player**  
-A web music player with a responsive interface.
+### **4. User Authentication System (Firebase Auth)**  
+Login, Signup, Password management using Firebase Authentication.  
+A complete authentication workflow suitable for real-world products.
 
-🔗 Repo: https://github.com/aviraj2002/BollyTune-Music-Player
-
+🔗 Repo: https://github.com/aviraj2002/User_Authentication
 ---
+### **5. College Smart Complaint Management System (Full-Stack Project)
 
-### **5. UltraEdit Web Clone**  
-UI clone of UltraEdit’s landing page.
+A practical system that allows students to submit complaints online and admins to manage, track and resolve them.
+It highlights your ability to work with forms, validation, dynamic UI and backend-like workflows.
 
-🔗 Repo: https://github.com/aviraj2002/UltraEdit_Web_Clone
+What it includes:
+
+Complaint submission module
+
+Admin dashboard view
+
+Status tracking
+
+Clean and structured frontend
+
+Real-world use case
+
+🔗 Repo: https://github.com/aviraj2002/College-Smart-Complaint-Management-System
 
 ---
 
